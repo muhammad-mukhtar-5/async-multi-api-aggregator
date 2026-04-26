@@ -19,14 +19,15 @@ This Python script demonstrates asynchronous API aggregation by concurrently fet
    ```
    pip install httpx
    ```
-   ```
    powershell
+   ```
+   
    python -m pip install -r requirements.txt
    ```
    If you do not have `requirements.txt` installed, install `requests` directly:
    
    ```
-   powershell
+   
    python -m pip install requests
    ```
 ## Usage
